@@ -1,0 +1,70 @@
+2026-04-12 23:59:55,365 | INFO     | InsuranceMAS.Main                   | Loaded 5 test cases.
+2026-04-12 23:59:55,366 | INFO     | InsuranceMAS.Runner                 | 
+######################################################################
+2026-04-12 23:59:55,366 | INFO     | InsuranceMAS.Runner                 |   EXPERIMENT: Mode = STRUCTURED
+2026-04-12 23:59:55,366 | INFO     | InsuranceMAS.Runner                 | ######################################################################
+2026-04-12 23:59:55,373 | INFO     | InsuranceMAS.Pipeline               |   PIPELINE START — Case: CASE_001 | Mode: STRUCTURED
+2026-04-12 23:59:55,376 | INFO     | InsuranceMAS.UserAgent              | [UserAgent] Processing case CASE_001 in [structured] mode
+2026-04-12 23:59:55,380 | INFO     | InsuranceMAS.PolicyRecommendationAgent | [PolicyRecommendationAgent] Recommended policy: HEALTH | Premium: $306.0/mo | Risk: low
+2026-04-12 23:59:55,389 | INFO     | InsuranceMAS.ComplianceAgent        | [ComplianceAgent] Eligibility=eligible | Compliance=compliant | Policy=health | Risk=low
+2026-04-12 23:59:55,392 | INFO     | InsuranceMAS.Pipeline               |   PIPELINE END — Case: CASE_001
+2026-04-12 23:59:55,392 | INFO     | InsuranceMAS.Pipeline               |   Result: ELIGIBLE | Risk: low | Success: True | Errors: 0
+2026-04-12 23:59:55,396 | INFO     | InsuranceMAS.Pipeline               |   PIPELINE START — Case: CASE_002 | Mode: STRUCTURED
+2026-04-12 23:59:55,401 | INFO     | InsuranceMAS.UserAgent              | [UserAgent] Processing case CASE_002 in [structured] mode
+2026-04-12 23:59:55,403 | INFO     | InsuranceMAS.PolicyRecommendationAgent | [PolicyRecommendationAgent] Recommended policy: LIFE | Premium: $520.0/mo | Risk: medium
+2026-04-12 23:59:55,411 | INFO     | InsuranceMAS.ComplianceAgent        | [ComplianceAgent] Eligibility=conditional | Compliance=review_needed | Policy=life | Risk=very_high
+2026-04-12 23:59:55,415 | INFO     | InsuranceMAS.Pipeline               |   PIPELINE END — Case: CASE_002
+2026-04-12 23:59:55,416 | INFO     | InsuranceMAS.Pipeline               |   Result: CONDITIONAL | Risk: very_high | Success: True | Errors: 0
+2026-04-12 23:59:55,421 | INFO     | InsuranceMAS.Pipeline               |   PIPELINE START — Case: CASE_003 | Mode: STRUCTURED
+2026-04-12 23:59:55,423 | INFO     | InsuranceMAS.UserAgent              | [UserAgent] Processing case CASE_003 in [structured] mode
+2026-04-12 23:59:55,426 | INFO     | InsuranceMAS.PolicyRecommendationAgent | [PolicyRecommendationAgent] Recommended policy: HEALTH | Premium: $852.15/mo | Risk: high
+2026-04-12 23:59:55,433 | INFO     | InsuranceMAS.ComplianceAgent        | [ComplianceAgent] Eligibility=conditional | Compliance=review_needed | Policy=health | Risk=very_high
+2026-04-12 23:59:55,436 | INFO     | InsuranceMAS.Pipeline               |   PIPELINE END — Case: CASE_003
+2026-04-12 23:59:55,436 | INFO     | InsuranceMAS.Pipeline               |   Result: CONDITIONAL | Risk: very_high | Success: True | Errors: 0
+2026-04-12 23:59:55,440 | INFO     | InsuranceMAS.Pipeline               |   PIPELINE START — Case: CASE_004 | Mode: STRUCTURED
+2026-04-12 23:59:55,443 | INFO     | InsuranceMAS.UserAgent              | [UserAgent] Processing case CASE_004 in [structured] mode
+2026-04-12 23:59:55,446 | INFO     | InsuranceMAS.PolicyRecommendationAgent | [PolicyRecommendationAgent] Recommended policy: LIFE | Premium: $369.2/mo | Risk: medium
+2026-04-12 23:59:55,453 | INFO     | InsuranceMAS.ComplianceAgent        | [ComplianceAgent] Eligibility=eligible | Compliance=compliant | Policy=life | Risk=high
+2026-04-12 23:59:55,455 | INFO     | InsuranceMAS.Pipeline               |   PIPELINE END — Case: CASE_004
+2026-04-12 23:59:55,455 | INFO     | InsuranceMAS.Pipeline               |   Result: ELIGIBLE | Risk: high | Success: True | Errors: 0
+2026-04-12 23:59:55,458 | INFO     | InsuranceMAS.Pipeline               |   PIPELINE START — Case: CASE_005 | Mode: STRUCTURED
+2026-04-12 23:59:55,460 | INFO     | InsuranceMAS.UserAgent              | [UserAgent] Processing case CASE_005 in [structured] mode
+2026-04-12 23:59:55,462 | INFO     | InsuranceMAS.PolicyRecommendationAgent | [PolicyRecommendationAgent] Recommended policy: AUTO | Premium: $150.0/mo | Risk: low
+2026-04-12 23:59:55,467 | INFO     | InsuranceMAS.ComplianceAgent        | [ComplianceAgent] Eligibility=eligible | Compliance=compliant | Policy=auto | Risk=low
+2026-04-12 23:59:55,469 | INFO     | InsuranceMAS.Pipeline               |   PIPELINE END — Case: CASE_005
+2026-04-12 23:59:55,469 | INFO     | InsuranceMAS.Pipeline               |   Result: ELIGIBLE | Risk: low | Success: True | Errors: 0
+2026-04-12 23:59:55,472 | INFO     | InsuranceMAS.Runner                 | 
+######################################################################
+2026-04-12 23:59:55,472 | INFO     | InsuranceMAS.Runner                 |   EXPERIMENT: Mode = FREE_TEXT
+2026-04-12 23:59:55,472 | INFO     | InsuranceMAS.Runner                 | ######################################################################
+2026-04-12 23:59:55,474 | INFO     | InsuranceMAS.Pipeline               |   PIPELINE START — Case: CASE_001 | Mode: FREE_TEXT
+2026-04-12 23:59:55,476 | INFO     | InsuranceMAS.UserAgent              | [UserAgent] Processing case CASE_001 in [free_text] mode
+2026-04-12 23:59:55,478 | INFO     | InsuranceMAS.PolicyRecommendationAgent | [PolicyRecommendationAgent] Recommended policy: HEALTH | Premium: $306.0/mo | Risk: low
+2026-04-12 23:59:55,484 | INFO     | InsuranceMAS.ComplianceAgent        | [ComplianceAgent] Eligibility=eligible | Compliance=compliant | Policy=health | Risk=low
+2026-04-12 23:59:55,487 | INFO     | InsuranceMAS.Pipeline               |   PIPELINE END — Case: CASE_001
+2026-04-12 23:59:55,487 | INFO     | InsuranceMAS.Pipeline               |   Result: ELIGIBLE | Risk: low | Success: True | Errors: 4
+2026-04-12 23:59:55,490 | INFO     | InsuranceMAS.Pipeline               |   PIPELINE START — Case: CASE_002 | Mode: FREE_TEXT
+2026-04-12 23:59:55,492 | INFO     | InsuranceMAS.UserAgent              | [UserAgent] Processing case CASE_002 in [free_text] mode
+2026-04-12 23:59:55,494 | INFO     | InsuranceMAS.PolicyRecommendationAgent | [PolicyRecommendationAgent] Recommended policy: LIFE | Premium: $416.0/mo | Risk: medium
+2026-04-12 23:59:55,500 | INFO     | InsuranceMAS.ComplianceAgent        | [ComplianceAgent] Eligibility=eligible | Compliance=compliant | Policy=health | Risk=high
+2026-04-12 23:59:55,502 | INFO     | InsuranceMAS.Pipeline               |   PIPELINE END — Case: CASE_002
+2026-04-12 23:59:55,502 | INFO     | InsuranceMAS.Pipeline               |   Result: ELIGIBLE | Risk: high | Success: True | Errors: 3
+2026-04-12 23:59:55,506 | INFO     | InsuranceMAS.Pipeline               |   PIPELINE START — Case: CASE_003 | Mode: FREE_TEXT
+2026-04-12 23:59:55,508 | INFO     | InsuranceMAS.UserAgent              | [UserAgent] Processing case CASE_003 in [free_text] mode
+2026-04-12 23:59:55,510 | INFO     | InsuranceMAS.PolicyRecommendationAgent | [PolicyRecommendationAgent] Recommended policy: HEALTH | Premium: $852.15/mo | Risk: high
+2026-04-12 23:59:55,514 | INFO     | InsuranceMAS.ComplianceAgent        | [ComplianceAgent] Eligibility=conditional | Compliance=review_needed | Policy=health | Risk=very_high
+2026-04-12 23:59:55,515 | INFO     | InsuranceMAS.Pipeline               |   PIPELINE END — Case: CASE_003
+2026-04-12 23:59:55,516 | INFO     | InsuranceMAS.Pipeline               |   Result: CONDITIONAL | Risk: very_high | Success: True | Errors: 3
+2026-04-12 23:59:55,518 | INFO     | InsuranceMAS.Pipeline               |   PIPELINE START — Case: CASE_004 | Mode: FREE_TEXT
+2026-04-12 23:59:55,521 | INFO     | InsuranceMAS.UserAgent              | [UserAgent] Processing case CASE_004 in [free_text] mode
+2026-04-12 23:59:55,523 | INFO     | InsuranceMAS.PolicyRecommendationAgent | [PolicyRecommendationAgent] Recommended policy: LIFE | Premium: $369.2/mo | Risk: medium
+2026-04-12 23:59:55,528 | INFO     | InsuranceMAS.ComplianceAgent        | [ComplianceAgent] Eligibility=eligible | Compliance=compliant | Policy=health | Risk=low
+2026-04-12 23:59:55,529 | INFO     | InsuranceMAS.Pipeline               |   PIPELINE END — Case: CASE_004
+2026-04-12 23:59:55,529 | INFO     | InsuranceMAS.Pipeline               |   Result: ELIGIBLE | Risk: low | Success: True | Errors: 5
+2026-04-12 23:59:55,531 | INFO     | InsuranceMAS.Pipeline               |   PIPELINE START — Case: CASE_005 | Mode: FREE_TEXT
+2026-04-12 23:59:55,533 | INFO     | InsuranceMAS.UserAgent              | [UserAgent] Processing case CASE_005 in [free_text] mode
+2026-04-12 23:59:55,534 | INFO     | InsuranceMAS.PolicyRecommendationAgent | [PolicyRecommendationAgent] Recommended policy: HEALTH | Premium: $330.0/mo | Risk: low
+2026-04-12 23:59:55,540 | INFO     | InsuranceMAS.ComplianceAgent        | [ComplianceAgent] Eligibility=eligible | Compliance=compliant | Policy=health | Risk=low
+2026-04-12 23:59:55,542 | INFO     | InsuranceMAS.Pipeline               |   PIPELINE END — Case: CASE_005
+2026-04-12 23:59:55,542 | INFO     | InsuranceMAS.Pipeline               |   Result: ELIGIBLE | Risk: low | Success: True | Errors: 3
+2026-04-12 23:59:55,545 | INFO     | InsuranceMAS.Metrics                | Comparison table generated

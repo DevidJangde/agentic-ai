@@ -1,0 +1,212 @@
+{
+  "structured": {
+    "mode": "structured",
+    "n_cases": 5,
+    "task_success_rate": 100.0,
+    "accuracy": {
+      "overall_pct": 40.0,
+      "policy_pct": 100.0,
+      "eligibility_pct": 60.0,
+      "risk_tier_pct": 60.0,
+      "compliance_pct": 60.0
+    },
+    "communication": {
+      "total_messages": 15,
+      "avg_exchanges_per_case": 3.0,
+      "parse_errors": 0,
+      "parse_error_rate_pct": 0.0,
+      "ambiguity_count": 0
+    },
+    "errors": {
+      "total_errors": 0,
+      "avg_errors_per_case": 0.0
+    },
+    "per_case": [
+      {
+        "case_id": "CASE_001",
+        "success": true,
+        "accuracy": {
+          "overall": true,
+          "policy": true,
+          "eligibility": true,
+          "risk_tier": true,
+          "compliance": true
+        },
+        "errors": 0,
+        "exchanges": 3,
+        "eligibility": "eligible",
+        "risk_tier": "low",
+        "premium": 306.0
+      },
+      {
+        "case_id": "CASE_002",
+        "success": true,
+        "accuracy": {
+          "overall": false,
+          "policy": true,
+          "eligibility": true,
+          "risk_tier": false,
+          "compliance": true
+        },
+        "errors": 0,
+        "exchanges": 3,
+        "eligibility": "conditional",
+        "risk_tier": "very_high",
+        "premium": 520.0
+      },
+      {
+        "case_id": "CASE_003",
+        "success": true,
+        "accuracy": {
+          "overall": false,
+          "policy": true,
+          "eligibility": false,
+          "risk_tier": true,
+          "compliance": false
+        },
+        "errors": 0,
+        "exchanges": 3,
+        "eligibility": "conditional",
+        "risk_tier": "very_high",
+        "premium": 852.15
+      },
+      {
+        "case_id": "CASE_004",
+        "success": true,
+        "accuracy": {
+          "overall": false,
+          "policy": true,
+          "eligibility": false,
+          "risk_tier": false,
+          "compliance": false
+        },
+        "errors": 0,
+        "exchanges": 3,
+        "eligibility": "eligible",
+        "risk_tier": "high",
+        "premium": 369.2
+      },
+      {
+        "case_id": "CASE_005",
+        "success": true,
+        "accuracy": {
+          "overall": true,
+          "policy": true,
+          "eligibility": true,
+          "risk_tier": true,
+          "compliance": true
+        },
+        "errors": 0,
+        "exchanges": 3,
+        "eligibility": "eligible",
+        "risk_tier": "low",
+        "premium": 150.0
+      }
+    ]
+  },
+  "free_text": {
+    "mode": "free_text",
+    "n_cases": 5,
+    "task_success_rate": 100.0,
+    "accuracy": {
+      "overall_pct": 20.0,
+      "policy_pct": 40.0,
+      "eligibility_pct": 60.0,
+      "risk_tier_pct": 80.0,
+      "compliance_pct": 60.0
+    },
+    "communication": {
+      "total_messages": 15,
+      "avg_exchanges_per_case": 3.0,
+      "parse_errors": 15,
+      "parse_error_rate_pct": 100.0,
+      "ambiguity_count": 1
+    },
+    "errors": {
+      "total_errors": 17,
+      "avg_errors_per_case": 3.4
+    },
+    "per_case": [
+      {
+        "case_id": "CASE_001",
+        "success": true,
+        "accuracy": {
+          "overall": true,
+          "policy": true,
+          "eligibility": true,
+          "risk_tier": true,
+          "compliance": true
+        },
+        "errors": 3,
+        "exchanges": 3,
+        "eligibility": "eligible",
+        "risk_tier": "low",
+        "premium": 300.0
+      },
+      {
+        "case_id": "CASE_002",
+        "success": true,
+        "accuracy": {
+          "overall": false,
+          "policy": false,
+          "eligibility": false,
+          "risk_tier": true,
+          "compliance": false
+        },
+        "errors": 3,
+        "exchanges": 3,
+        "eligibility": "eligible",
+        "risk_tier": "high",
+        "premium": 300.0
+      },
+      {
+        "case_id": "CASE_003",
+        "success": true,
+        "accuracy": {
+          "overall": false,
+          "policy": true,
+          "eligibility": true,
+          "risk_tier": false,
+          "compliance": true
+        },
+        "errors": 5,
+        "exchanges": 3,
+        "eligibility": "eligible",
+        "risk_tier": "high",
+        "premium": 300.0
+      },
+      {
+        "case_id": "CASE_004",
+        "success": true,
+        "accuracy": {
+          "overall": false,
+          "policy": false,
+          "eligibility": false,
+          "risk_tier": true,
+          "compliance": false
+        },
+        "errors": 3,
+        "exchanges": 3,
+        "eligibility": "eligible",
+        "risk_tier": "medium",
+        "premium": 300.0
+      },
+      {
+        "case_id": "CASE_005",
+        "success": true,
+        "accuracy": {
+          "overall": false,
+          "policy": false,
+          "eligibility": true,
+          "risk_tier": true,
+          "compliance": true
+        },
+        "errors": 3,
+        "exchanges": 3,
+        "eligibility": "eligible",
+        "risk_tier": "low",
+        "premium": 300.0
+      }
+    ]
+  }
+}
